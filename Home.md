@@ -2,11 +2,13 @@ Welcome to the KDM_ICP3 wiki!
 
 
 **a. Description about the ICP**
-Using python libraries or custom code perform the followingtasks:
+Using python libraries or custom code perform the following tasks:
 
 _•IE: Triplet ExtractionPerform triplet extraction on input sentencesof your choice._
 
+
 _•WordNet Task:(use the nltk wordnet library provided in the source code) _
+
 Perform following lexical relations:
 1.Hyponym (a more specific concept)
 2.Hypernym (a more general concept)
@@ -27,6 +29,7 @@ I add my explanation to the code.
 ![](https://github.com/Yousefalmutairi91/KDM_ICP3/blob/main/Screenshots/Screen%20Shot5.png?raw=true)
 
 **d. Video link **
+
 [Video link](https://drive.google.com/file/d/1IYlyOGRzC5_KXbAuK7hGpPwse3cf7fL6/view?usp=sharing)
 
 
