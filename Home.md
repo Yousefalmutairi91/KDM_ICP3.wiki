@@ -1,10 +1,18 @@
 Welcome to the KDM_ICP3 wiki!
 
 
+**a. Description about the ICP**
+Using python libraries or custom code perform the followingtasks:
 
-****2.Screenshots of code and Data analysis tasks****
-![](https://github.com/Yousefalmutairi91/KDM_ICP3/blob/main/Screenshots/Screen%20Shot1.png)
-![](https://github.com/Yousefalmutairi91/KDM_ICP3/blob/main/Screenshots/Screen%20Shot2.png)
+_•IE: Triplet ExtractionPerform triplet extraction on input sentencesof your choice._
+
+_•WordNet Task:(use the nltk wordnet library provided in the source code) _
+Perform following lexical relations:
+1.Hyponym (a more specific concept)
+2.Hypernym (a more general concept)
+3.Meronym (denotes a part of something)
+4.Holonym (denotes membership to something)
+5.Entailment (denotes how verbs are involved)
 
 **b. Objective **
 The object of this project is to help us to analyze text (might be too long complex text) and extract specific words or sentences without losing the context.
@@ -23,6 +31,7 @@ I add my explanation to the code.
 
 
 **e. Conclusion **
+
 _**i. What you have learned from the ICP?**_
 I learned how to extract the text by using the textacy library, and how to use the English dictionary to find out the Hyponym, Hypernym, Meronym, Holonym, Entailment by using the WordNet.
 
